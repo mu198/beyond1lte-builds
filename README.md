@@ -38,7 +38,7 @@ Prüfsumme vor dem Flashen kontrollieren: `sha256sum -c <datei>.sha256sum`
 
 ## Credits
 
-Diese Builds bauen auf der Arbeit vieler Leute auf, siehe die Release-Notizen. Besonderer Dank an **LineageOS**, **Tim Zimmermann (Linux4)** für die Gerätebäume und alle, deren Commits darin stecken.
+Diese Builds bauen auf der Arbeit vieler Leute auf, siehe die Release-Notizen. Besonderer Dank an **LineageOS**, **Linux4** für die Gerätebäume und alle, deren Commits darin stecken.
 
 ---
 
