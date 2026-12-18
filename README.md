@@ -31,6 +31,19 @@ Each variant has a matching `recovery-….img`, `vbmeta-….img` and `.sha256sum
 
 Verify the checksum before flashing: `sha256sum -c <file>.sha256sum`
 
+## Updating (already on one of these builds)
+
+No Odin/Heimdall needed:
+
+1. Reboot to **recovery**.
+2. If the release has a new recovery/vbmeta: **Advanced → Enter fastboot** (fastbootd), then on your PC:
+   `fastboot flash recovery recovery-….img`
+   `fastboot flash vbmeta vbmeta-….img`
+   then **Reboot to recovery** so the new recovery is used.
+3. **Apply update → Apply from ADB** → `adb sideload <zip>` → reboot.
+
+Only the very first install from Samsung stock firmware needs download mode (Odin/Heimdall), because Samsung's bootloader has no fastboot.
+
 ## Notes
 
 - LineageOS and Evolution X builds are signed with **different keys**. Switching between them requires **Format data**.
