@@ -1,45 +1,41 @@
-# Inoffizielle Builds für Galaxy S10 (beyond1lte) und Galaxy Tab S6 Lite (gta4xlwifi)
+# Unofficial builds for the Galaxy S10 (beyond1lte) and Galaxy Tab S6 Lite (gta4xlwifi)
 
-Hier gibt es **inoffizielle Testbuilds** von LineageOS und Evolution X für
+**Unofficial test builds** of LineageOS and Evolution X for
 
 - **Samsung Galaxy S10** (`beyond1lte`, SM-G973F)
-- **Samsung Galaxy Tab S6 Lite WLAN** (`gta4xlwifi`, SM-P610)
+- **Samsung Galaxy Tab S6 Lite Wi-Fi** (`gta4xlwifi`, SM-P610)
 
-Die Dateien hängen an den [Releases](../../releases). In diesem Repository liegt **kein Quellcode**, nur die Builds und diese Hinweise.
+Downloads are attached to the [Releases](../../releases). This repository contains **no source code**, only the builds and these notes.
 
-> ⚠️ Es sind Testbuilds für eine kleine Testergruppe. Benutzung auf eigene Gefahr. Vorher unbedingt ein Backup machen.
+> ⚠️ These are test builds for a small group of testers. Use at your own risk and make a backup first.
 
-## Varianten
+## Variants
 
-| Variante | Inhalt |
+| Variant | Contents |
 |---|---|
-| `…-MindTheGapps.zip` | LineageOS mit Google-Diensten (MindTheGapps) |
-| `…-vanilla.zip` | LineageOS ohne Google-Dienste |
-| `EvolutionX-…zip` | Evolution X (mit Google-Diensten) |
+| `…-MindTheGapps.zip` | LineageOS with Google apps (MindTheGapps) |
+| `…-vanilla.zip` | LineageOS without Google apps |
+| `EvolutionX-….zip.part1` + `.part2` | Evolution X (with Google apps), split in two parts – see the release notes for how to join them |
 
-Pro Variante gibt es eine passende `recovery-….img`, eine `vbmeta-….img` und eine `.sha256sum`-Datei.
+Each variant has a matching `recovery-….img`, `vbmeta-….img` and `.sha256sum`.
 
-## Installation (Kurzfassung)
+## Installation (short)
 
-1. Bootloader entsperren (OEM-Entsperrung in den Entwickleroptionen, danach im Download-Modus).
-2. Gerät in den **Download-Modus** bringen und die passende `recovery-….img` und `vbmeta-….img` flashen, z. B. mit Heimdall:
+1. Unlock the bootloader (OEM unlocking in developer options, then in download mode).
+2. Boot into **download mode** and flash the matching `recovery-….img` and `vbmeta-….img`, e.g. with Heimdall:
    `heimdall flash --RECOVERY recovery-….img --VBMETA vbmeta-….img --no-reboot`
-3. Direkt in die **Recovery** booten (S10: Bixby + Lautstärke hoch + Power).
-4. Bei der Erstinstallation oder beim Wechsel zwischen LineageOS und Evolution X: **Factory reset → Format data**.
-5. **Apply update → Apply from ADB** und am PC: `adb sideload <zip>`
-6. Neu starten.
+3. Boot straight into **recovery** (S10: Bixby + Volume up + Power; Tab: Volume up + Power).
+4. First install or switching between LineageOS and Evolution X: **Factory reset → Format data**.
+5. **Apply update → Apply from ADB**, then on your PC: `adb sideload <zip>`
+6. Reboot.
 
-Prüfsumme vor dem Flashen kontrollieren: `sha256sum -c <datei>.sha256sum`
+Verify the checksum before flashing: `sha256sum -c <file>.sha256sum`
 
-## Hinweise
+## Notes
 
-- LineageOS- und Evolution-X-Builds sind mit **unterschiedlichen Schlüsseln** signiert. Ein Wechsel zwischen beiden geht nur mit **Format data**.
-- Updates innerhalb derselben Variante gehen ohne Datenverlust per Sideload.
+- LineageOS and Evolution X builds are signed with **different keys**. Switching between them requires **Format data**.
+- Updates within the same variant can be sideloaded without losing data.
 
 ## Credits
 
-Diese Builds bauen auf der Arbeit vieler Leute auf, siehe die Release-Notizen. Besonderer Dank an **LineageOS**, **Linux4** für die Gerätebäume und alle, deren Commits darin stecken.
-
----
-
-*English:* Unofficial test builds of LineageOS 24.0 and Evolution X for the Galaxy S10 (beyond1lte) and Galaxy Tab S6 Lite Wi-Fi (gta4xlwifi). Downloads are in [Releases](../../releases). Use at your own risk.
+These builds are based on the work of many people, see the release notes. Special thanks to **LineageOS**, **Linux4** for the device trees, and everyone whose commits are included.
